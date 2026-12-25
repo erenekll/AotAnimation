@@ -1,0 +1,25 @@
+Attack Titan: Idle, Zombie Run, Sprint, Punching, Cross Punch, Roaring, Hit Reaction, Falling Back Death
+
+Founding Titan: Standing Idle, Walking, Zombie Attack, Screaming, Hit Reaction, Falling Back Death
+
+Colossal Titan: Breathing Idle, Drunken Walk, Walking, Overhead Slam, Stomp, Screaming, Hit Reaction, Falling Forward Death
+
+Armored Titan: Boxing Idle, Jogging, Running, Shoulder Tackle, Hook Punch, Roaring, Hit Reaction, Falling Back Death
+
+Female Titan: Fighting Idle, Jogging, Sprint, Roundhouse Kick, Elbow Strike, Screaming, Hit Reaction, Falling Back Death
+
+Beast Titan: Gorilla Idle, Knuckle Walk, Running, Baseball Throw, Ground Pound, Roaring, Hit Reaction, Falling Forward Death
+
+Jaw Titan: Crouched Idle, Fast Run, Sprint, Claw Swipe, Pounce Bite, Roaring, Hit Reaction, Falling Forward Death
+
+Cart Titan (dört ayaklı — Mixamo'da birebir karşılığı yok): Quadruped Idle, Quadruped Run, Quadruped Gallop, Lunge Bite, Tail Whip, Roaring, Hit Reaction, Falling Forward Death
+
+Warhammer Titan: Sword And Shield Idle, Walking, Jogging, Overhead Slash, Hammer Slam, Roaring, Hit Reaction, Falling Back Death
+
+2. Oyuncu / ODM Paketi
+Idle, Running, Sprint, Jump, Falling Idle, Landing, Running Slide, Throw, Swimming, Flying, Slash, Spinning Slash, Reloading, Hit Reaction, Falling Back Death
+
+3. Başıboş Gezen Paketi
+Saf / Anormal Titan: Zombie Idle, Drunken Walk, Looking Around, Zombie Walk, Zombie Run, Zombie Attack, Stumbling
+
+Sivil NPC: Breathing Idle, Walking, Running, Cowering, Talking
